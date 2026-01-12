@@ -1,0 +1,33 @@
+{
+    "name": "Azure Developer CLI",
+    // See https://github.com/devcontainers/images/tree/main/src/dotnet for list of supported versions.
+    "image": "mcr.microsoft.com/devcontainers/dotnet:8.0",
+    "features": {
+        // See https://containers.dev/features for list of features
+        "ghcr.io/devcontainers/features/azure-cli:1": {},
+        "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+        "ghcr.io/devcontainers/features/dotnet:2": {},
+        "ghcr.io/devcontainers/features/github-cli:1": {},
+        "ghcr.io/azure/azure-dev/azd:latest": {}
+    },
+    "customizations": {
+        "vscode": {    
+            "extensions": [
+                "ms-azuretools.azure-dev",
+                "ms-azuretools.vscode-bicep",
+                "ms-azuretools.vscode-docker",
+                "ms-dotnettools.csharp",
+                "humao.rest-client",
+                "ms-azuretools.vscode-apimanagement",
+                "ms-azuretools.vscode-azurecontainerapps",
+                "GitHub.copilot"
+            ]
+        }
+    },
+    "forwardPorts": [8080],
+    "postCreateCommand": ".devcontainer/postCreate.sh",
+    "remoteUser": "vscode",
+    "hostRequirements": {
+        "memory": "8gb"
+    }
+}
